@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNSICHTBARE STADT — Eine generative Stadterzählung</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- LAYER 0: The Breathing City (Satellite Base) -->
+    <canvas id="city-canvas"></canvas>
+
+    <!-- LAYER 1: Textual Atmosphere -->
+    <div id="text-atmosphere"></div>
+
+    <!-- LAYER 2: The Reading Interface -->
+    <div id="reading-interface">
+        <!-- Central Poem Generator -->
+        <div id="poem-generator">
+            <div id="poem-title"></div>
+            <div id="poem-body"></div>
+            <div id="poem-coordinates"></div>
+        </div>
+
+        <!-- Vertical Timeline -->
+        <div id="timeline-vertical">
+            <div class="timeline-marker" data-year="1933">1933</div>
+            <div class="timeline-marker" data-year="1945">1945</div>
+            <div class="timeline-marker" data-year="1961">1961</div>
+            <div class="timeline-marker" data-year="1989">1989</div>
+            <div class="timeline-marker" data-year="2024">2024</div>
+        </div>
+
+        <!-- Interactive Text Fragments -->
+        <div id="floating-fragments"></div>
+    </div>
+
+    <!-- LAYER 3: Cursor Trail (Memory Traces) -->
+    <canvas id="cursor-trail"></canvas>
+
+    <!-- LAYER 4: Cinematic Overlay -->
+    <div id="cinematic-overlay">
+        <div id="narrative-scroller"></div>
+    </div>
+
+    <!-- LAYER 5: Control Interface -->
+    <div id="control-panel">
+        <div class="control-section">
+            <div class="control-label" data-de="ATMUNG" data-en="BREATHING" data-fa="نفس">ATMUNG</div>
+            <div class="control-value" id="breathing-mode">LANGSAM</div>
+        </div>
+        <div class="control-section">
+            <div class="control-label" data-de="ZEIT" data-en="TIME" data-fa="زمان">ZEIT</div>
+            <div class="control-value" id="current-year">1961</div>
+        </div>
+        <div class="control-section">
+            <div class="control-label" data-de="TIEFE" data-en="DEPTH" data-fa="عمق">TIEFE</div>
+            <div class="control-value" id="layer-depth">03</div>
+        </div>
+    </div>
+
+    <!-- LAYER 6: Title & Instructions -->
+    <div id="title-system">
+        <h1 id="main-title">
+            <span class="title-line">UNSICHTBARE</span>
+            <span class="title-line">STADT</span>
+        </h1>
+        <div id="subtitle">
+            <span class="subtitle-text" data-de="Eine generative Stadterzählung" data-en="A Generative City Narrative" data-fa="یک روایت شهری مولد">Eine generative Stadterzählung</span><br>
+            <span class="instruction" data-de="Bewegen Sie die Maus / Scrollen Sie / Warten Sie" data-en="Move Mouse / Scroll / Wait" data-fa="موس را حرکت دهید / اسکرول کنید / صبر کنید">Bewegen Sie die Maus / Scrollen Sie / Warten Sie</span>
+        </div>
+    </div>
+
+    <!-- Language Switcher -->
+    <div id="language-switcher">
+        <button class="lang-btn active" data-lang="de">DE</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="fa">فا</button>
+    </div>
+
+    <!-- Sound System (Optional) -->
+    <div id="sound-indicator">
+        <span id="sound-toggle">◼</span>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
